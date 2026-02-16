@@ -1,0 +1,73 @@
+expense,category
+pizza,Food
+burger,Food
+sandwich,Food
+coffee,Food
+tea,Food
+breakfast,Food
+lunch,Food
+dinner,Food
+restaurant,Food
+groceries,Food
+supermarket,Food
+milk,Food
+bread,Food
+eggs,Food
+vegetables,Food
+fruits,Food
+
+uber,Transport
+ola,Transport
+bus,Transport
+train,Transport
+metro,Transport
+taxi,Transport
+auto,Transport
+petrol,Transport
+diesel,Transport
+fuel,Transport
+parking,Transport
+
+movie,Entertainment
+netflix,Entertainment
+amazon prime,Entertainment
+spotify,Entertainment
+youtube premium,Entertainment
+games,Entertainment
+concert,Entertainment
+theatre,Entertainment
+
+electricity bill,Bills
+water bill,Bills
+internet bill,Bills
+wifi bill,Bills
+mobile recharge,Bills
+phone bill,Bills
+gas bill,Bills
+rent,Bills
+
+shopping,Shopping
+clothes,Shopping
+shoes,Shopping
+amazon shopping,Shopping
+flipkart shopping,Shopping
+electronics,Shopping
+laptop,Shopping
+mobile phone,Shopping
+
+hospital,Health
+doctor,Health
+medicine,Health
+pharmacy,Health
+medical test,Health
+
+gym,Personal
+salon,Personal
+haircut,Personal
+cosmetics,Personal
+
+school fees,Education
+college fees,Education
+books,Education
+course,Education
+training,Education
